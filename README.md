@@ -2,6 +2,10 @@
 
 An interactive landscape iOS card game built with **Swift** and **UIKit (Storyboard)**. The app personalizes each match using the player's saved name and real-time location, runs an automated 10-round card battle against the computer (`PC`), and displays the final results on a dedicated end screen.
 
+## Demo Video
+
+[Watch Gameplay Demo Video (Google Drive)](https://drive.google.com/file/d/12L3TJVeCwyaG353VFNv4NLTL59mPmklW/view?usp=drive_link)
+
 ## Features
 
 - **Persistent Player Profile:** Saves the player's name locally using `UserDefaults` so it is remembered across launches.
